@@ -75,18 +75,22 @@ export default function GsapBackground() {
 
       {/* Soft particles layer */}
       <div className="absolute inset-0">
-        {Array.from({ length: 90 }).map((_, i) => (
-          <span
-            key={i}
-            className="gb-particle absolute block h-1 w-1 rounded-full"
-            style={{
-              top: `${Math.random() * 100}%`,
-              left: `${Math.random() * 100}%`,
-              background: "rgba(255,255,255,0.25)", // white neutral
-              boxShadow: "0 0 8px rgba(255,255,255,0.2)",
-            }}
-          />
-        ))}
+        {Array.from({ length: 90 }).map((_, i) => {
+          const topPct = (((i * 2654435761 + 1013904223) >>> 0) % 10000) / 100
+          const leftPct = (((i * 1664525 + 1013904223) >>> 0) % 10000) / 100
+          return (
+            <span
+              key={i}
+              className="gb-particle absolute block h-1 w-1 rounded-full"
+              style={{
+                top: `${topPct}%`,
+                left: `${leftPct}%`,
+                background: "rgba(255,255,255,0.25)", // white neutral
+                boxShadow: "0 0 8px rgba(255,255,255,0.2)",
+              }}
+            />
+          )
+        })}
       </div>
 
       {/* Subtle vignette; keep transparent so it never hides content */}

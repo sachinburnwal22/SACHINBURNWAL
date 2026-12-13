@@ -31,9 +31,12 @@ export default function CursorTrail() {
   useEffect(() => {
     if (reduced) return
 
-    const canvas = canvasRef.current!
-    const ctx = canvas.getContext("2d")
-    if (!ctx) return
+    const maybeCanvas = canvasRef.current
+    if (!maybeCanvas) return
+    const canvas: HTMLCanvasElement = maybeCanvas
+    const context = canvas.getContext("2d")
+    if (!context) return
+    const ctx: CanvasRenderingContext2D = context
 
     canvas.style.background = "transparent"
 

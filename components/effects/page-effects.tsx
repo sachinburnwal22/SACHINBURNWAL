@@ -6,9 +6,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger"
 
 export default function PageEffects() {
   useEffect(() => {
-    if (!gsap.core.globals()["ScrollTrigger"]) {
-      gsap.registerPlugin(ScrollTrigger)
-    }
+    gsap.registerPlugin(ScrollTrigger)
 
     const els = document.querySelectorAll<HTMLElement>("[data-animate]")
     els.forEach((el) => {

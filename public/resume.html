@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sachin Burnwal — Resume</title>
+  <style>
+    :root { --ink: #0a0b0f; --muted: #555966; --accent: #2f66b8; --rule: #d9dde6; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: var(--ink); background: #fff; line-height: 1.5; padding: 36px 24px; max-width: 860px; margin: 0 auto; }
+    header { border-bottom: 2px solid var(--ink); padding-bottom: 14px; margin-bottom: 18px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; }
+    h1 { font-size: 28px; letter-spacing: 0.04em; }
+    .meta { font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 12px; }
+    .meta a { color: var(--accent); text-decoration: none; }
+    .print-btn { background: var(--ink); color: #fff; border: 0; padding: 8px 14px; border-radius: 999px; font-size: 12px; cursor: pointer; }
+    section { margin-bottom: 18px; }
+    h2 { font-size: 12px; text-transform: uppercase; letter-spacing: 0.14em; color: var(--accent); border-bottom: 1px solid var(--rule); padding-bottom: 4px; margin-bottom: 10px; }
+    .item { margin-bottom: 10px; }
+    .row { display: flex; justify-content: space-between; gap: 12px; font-weight: 600; font-size: 14px; }
+    .sub { font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+    ul { padding-left: 18px; font-size: 13.5px; color: #222; }
+    li { margin-bottom: 3px; }
+    .skills-list p { font-size: 13.5px; margin-bottom: 4px; }
+    @media print { .print-btn { display: none; } body { padding: 18px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>SACHIN BURNWAL</h1>
+      <div class="meta">
+        <span>Kolkata, West Bengal, India</span>
+        <a href="mailto:sachinburnwal2004@gmail.com">sachinburnwal2004@gmail.com</a>
+        <a href="https://github.com/sachinburnwal22" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/sachinburnwal1/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://sachinburnwal.me" target="_blank" rel="noreferrer">sachinburnwal.me</a>
+      </div>
+    </div>
+    <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+  </header>
+
+  <section>
+    <h2>Education</h2>
+    <div class="item">
+      <div class="row"><span>Lovely Professional University — B.Tech in Computer Science and Engineering</span><span>Aug 2023 – Present</span></div>
+      <div class="sub">Punjab, India · GPA: 8.0</div>
+    </div>
+    <div class="item">
+      <div class="row"><span>Kendriya Vidyalaya Maithon Dam — Senior Secondary</span><span>Apr 2021 – Apr 2022</span></div>
+      <div class="sub">Jharkhand, India · CGPA: 9.2</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Professional Experience</h2>
+    <div class="item">
+      <div class="row"><span>Full-Stack Developer &amp; Site Manager — Stealthwingtechnologies Pvt. Ltd. (Remote)</span><span>March 2025 – Present</span></div>
+      <ul>
+        <li>Led complete development and maintenance of the company's primary website using the MERN stack, ensuring responsive performance and cross-browser compatibility.</li>
+        <li>Managed hosting, domain configuration, and DNS settings to ensure 99.9% uptime and optimal SEO performance.</li>
+        <li>Integrated dynamic content and scalable backend APIs to support business logic and customer interactions.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><span>AI Intern (AICTE Affiliated) — Infosys Springboard Virtual Internship 6.0 (Remote)</span><span>Sept 2025 – Nov 2025</span></div>
+      <ul>
+        <li>Selected for Infosys Springboard Virtual Internship 6.0 (AI domain), gaining hands-on experience in machine learning and AI model development.</li>
+        <li>Worked on project-based problem statements focusing on data preprocessing, model training, evaluation, and real-world AI use cases.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><span>Volunteer Educator — Rupnarayanpur Peace Welfare Organisation (On-Site)</span><span>Jun 2024 – Aug 2024</span></div>
+      <ul>
+        <li>Taught underprivileged children (approx. 50 students) during school vacations, improving foundational literacy by 20%.</li>
+        <li>Coordinated 10+ learning sessions and community activities engaging over 300 participants.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="item">
+      <div class="row"><span>AgroInsight – Smart Agriculture &amp; Crop Intelligence</span><span>2025</span></div>
+      <div class="sub">React · JavaScript · Tailwind CSS · Data Visualization · Vercel</div>
+      <ul>
+        <li>Built a responsive agricultural analytics platform delivering crop health, soil, and yield insights (<a href="https://agro-insight-mu.vercel.app/" target="_blank" rel="noreferrer">Live</a>).</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><span>AI-Driven Resume Builder</span><span>April 2025 – May 2025</span></div>
+      <div class="sub">React · Node.js · Express · Gemini API · MongoDB · Tailwind CSS · JWT Auth</div>
+      <ul>
+        <li>Developed a full-stack AI-powered resume builder generating ATS-friendly resumes via Google Gemini API.</li>
+        <li>Integrated JWT + MongoDB authentication and an ATS score checker for modern recruiting systems.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><span>SARATHI – AI-Based Assistive Communication Platform (SIH24')</span><span>Sept 2024 – Oct 2024</span></div>
+      <div class="sub">AI/ML · JavaScript · Web · Voice Recognition · NLP · Real-time GPS</div>
+      <ul>
+        <li>Developed an Android &amp; Web solution empowering specially-abled individuals, featuring SARATHISWAR (120+ language/dialect voice chatbot) and voice-triggered emergency GPS sharing (<a href="https://sarathi-assist.vercel.app/" target="_blank" rel="noreferrer">Live</a>).</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><span>Virsa – DevOps &amp; Cloud-Native Platform</span><span>2025</span></div>
+      <div class="sub">Docker · Kubernetes · CI/CD · Full-Stack Architecture</div>
+      <ul>
+        <li>Engineered containerized deployment pipelines, Kubernetes orchestration, and automated delivery workflows.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="skills-list">
+    <h2>Skills</h2>
+    <p><strong>Languages:</strong> JavaScript, Java, C, C++, Python, HTML, CSS, MySQL, ORACLE, PHP</p>
+    <p><strong>Frameworks &amp; Libraries:</strong> React.js, Node.js, Express.js, Tailwind CSS, GSAP, Three.js, SpringBoot, Bootstrap</p>
+    <p><strong>Tools &amp; Platforms:</strong> Git &amp; GitHub, MongoDB, Postman, Figma, Firebase, REST APIs, VS Code, Webpack, Netlify, Render, Hostinger, GoDaddy, Linux, Windows, Android, Vercel, Docker, Kubernetes</p>
+    <p><strong>Domains:</strong> Full-Stack Web Development, UI/UX Design, NLP, LLM, Machine Learning, Deep Learning</p>
+  </section>
+
+  <section>
+    <h2>Certifications &amp; Achievements</h2>
+    <ul>
+      <li><strong>1st Prize (Top Winner Team S5-100) – Paranox 2.0 National Innovation Hackathon</strong> — TechXNinjas, Newton School of Technology, Rishihood University, Sonipat (Nov 2025)</li>
+      <li><strong>4× National-Level Hackathon Qualifier</strong> — Served as Team Leader across all 4 National Finals</li>
+      <li><strong>Selected Contributor – GirlScript Summer of Code (GSSoC) 2025</strong> (Sept 2025)</li>
+      <li><strong>Advanced Docker and Kubernetes</strong> — Coursera / Packt Publishing (Sept 2025)</li>
+      <li><strong>Oracle Cloud Infrastructure 2025 Certified Generative AI Professional</strong> — Oracle (Aug 2025, valid until Aug 2027)</li>
+      <li><strong>Certified Ethical Hacker</strong> — Warlock Security (Feb 2024)</li>
+    </ul>
+  </section>
+</body>
+</html>

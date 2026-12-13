@@ -34,7 +34,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${sourceSans.variable} ${playfair.variable} antialiased`} suppressHydrationWarning>
-      <body className="relative font-sans">
+      <body className="relative font-sans" suppressHydrationWarning>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           <GsapBackground />
           <CursorTrail />

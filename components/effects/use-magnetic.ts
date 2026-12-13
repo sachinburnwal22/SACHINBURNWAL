@@ -7,8 +7,9 @@ export function useMagnetic<T extends HTMLElement>(strength = 0.25) {
   const ref = useRef<T | null>(null)
 
   useEffect(() => {
-    const el = ref.current
-    if (!el) return
+    const maybeEl = ref.current
+    if (!maybeEl) return
+    const el: T = maybeEl
 
     function onMove(e: MouseEvent) {
       const rect = el.getBoundingClientRect()
