@@ -24,6 +24,17 @@ export function renderTopbar() {
 export function renderHero() {
   return `
     <section id="hero" class="hero sink-target" aria-label="Hero">
+      <video
+        id="hero-bg-video"
+        class="hero-bg-video"
+        src="/hero-bg.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+        aria-hidden="true"
+      ></video>
       <canvas id="hero-ring-canvas" class="hero-canvas" aria-hidden="true"></canvas>
       <div class="hero-shade" aria-hidden="true"></div>
 
@@ -61,6 +72,15 @@ export function renderHero() {
 export function initHero(reducedMotion) {
   const heroEl = document.getElementById('hero');
   const canvas = document.getElementById('hero-ring-canvas');
+  const bgVideo = document.getElementById('hero-bg-video');
+
+  if (bgVideo) {
+    if (reducedMotion) {
+      bgVideo.pause();
+    } else {
+      bgVideo.play().catch(() => {});
+    }
+  }
 
   if (reducedMotion) {
     gsap.set(heroEl, { opacity: 1 });
@@ -147,6 +167,10 @@ export function initHero(reducedMotion) {
   const observer = new IntersectionObserver(
     (entries) => {
       isHeroVisible = entries[0]?.isIntersecting ?? true;
+      if (bgVideo) {
+        if (isHeroVisible) bgVideo.play().catch(() => {});
+        else bgVideo.pause();
+      }
     },
     { threshold: 0.02 }
   );
